@@ -1,0 +1,23 @@
+{
+  "name": "google-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Google Gmail and Calendar integration",
+  "main": "google-mcp-server.js",
+  "scripts": {
+    "start": "node google-mcp-server.js",
+    "auth": "node setup-auth.js"
+  },
+  "dependencies": {
+    "@google-cloud/local-auth": "^3.0.1",
+    "@modelcontextprotocol/sdk": "^1.18.1",
+    "googleapis": "^144.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "google",
+    "gmail",
+    "calendar"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
